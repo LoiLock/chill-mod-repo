@@ -1,0 +1,13 @@
+name = "Chill Mod"
+author = "LoiLock"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "4888eae8989ac38aeef4702be8c13ceb38e75782606cc96baf773dac41526eaf"
+
+[versions]
+fabric = "0.19.3"
+minecraft = "26.1.2"

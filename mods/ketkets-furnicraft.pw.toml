@@ -1,0 +1,13 @@
+name = "FurniCraft"
+filename = "ketkets-furnicraft-8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7OgRKPcG/versions/oOLml7ZZ/ketkets-furnicraft-8.jar"
+hash-format = "sha512"
+hash = "acc6caaa38569a326abe2c5089359973bb4e74b82970f99e728128e8008b48d93b8e099342322b25c1b823881056d038187cb3ecd74cd90cdb47e5ab885bf812"
+
+[update]
+[update.modrinth]
+mod-id = "7OgRKPcG"
+version = "oOLml7ZZ"

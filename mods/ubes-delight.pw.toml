@@ -1,0 +1,13 @@
+name = "Ube's Delight"
+filename = "ubesdelight-fabric-26.1.2-0.4.13.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PYjpoAys/versions/HsKvFAKn/ubesdelight-fabric-26.1.2-0.4.13.jar"
+hash-format = "sha512"
+hash = "167dc4e0d888815a2e92d8ea76600bd869ad46f27e1cff0e8795128ca3b34a9e5a422163228ce5344309b78a43627fa86f6a076a7a40367d48b7f1d53eb2f17c"
+
+[update]
+[update.modrinth]
+mod-id = "PYjpoAys"
+version = "HsKvFAKn"
